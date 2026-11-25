@@ -1536,6 +1536,18 @@
           "in_stock": null
         }
       ]
+    },
+    {
+      "timestamp": "2026-11-25T22:07:21.603623+00:00",
+      "deals": [
+        {
+          "retailer": "Target",
+          "list_price": 35.0,
+          "effective_price": 31.5,
+          "applied_coupon": "PRESOFFER",
+          "in_stock": null
+        }
+      ]
     }
   ]
 }
