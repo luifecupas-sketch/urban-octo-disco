@@ -9,7 +9,7 @@
 
 ## Retailers that could not be checked this run
 
-- **Amazon**: HTTP 503 (likely blocked or page moved)
+- **Amazon**: could not find a price on the page (layout changed or blocked)
 - **Best Buy**: request failed: HTTPSConnectionPool(host='www.bestbuy.com', port=443): Read timed out. (read timeout=20)
 - **Williams Sonoma**: HTTP 403 (likely blocked or page moved)
 - **Crate & Barrel**: HTTP 403 (likely blocked or page moved)
